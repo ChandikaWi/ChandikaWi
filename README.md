@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Chandika%20Wickramasena&fontSize=65&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Undergraduate%20%7C%20Full-Stack%20Developer&descAlignY=55&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Chandika%20Wickramasena&fontSize=65&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Graduate%20%7C%20Intern%20at%20Medcube%20USA%20LLC&descAlignY=55&descAlign=50" width="100%"/>
 </div>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&width=520&lines=Full-Stack+Web+Development;Machine+Learning+Enthusiast;Building+Innovative+Solutions;Cardiff+Metropolitan+University" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Graduate;Intern+at+Medcube+USA+LLC;Full-Stack+Developer+%26+AI%2FML+Enthusiast;Crafting+User-Centric+Software+Solutions" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,25 +22,72 @@
       <h2>👨‍💻 About Me</h2>
       <details open>
         <summary><b>🔥 Professional Summary (Click to collapse)</b></summary>
+        <p>
+          I am a <b>Software Engineering graduate</b> from <b>Cardiff Metropolitan University</b>, currently gaining industry experience as an <b>Intern at Medcube USA LLC</b>. Passionate about developing innovative, user-centric software solutions, I have a strong foundation in full-stack development and a keen interest in <b>Artificial Intelligence (AI)</b>, <b>Machine Learning (ML)</b>, and <b>Cloud Computing</b>.
+        </p>
         <ul>
-          <li>🎓 <b>Software Engineering Undergraduate</b> at Cardiff Metropolitan University.</li>
-          <li>💻 <b>Full-Stack Developer</b> specializing in MERN stack and AI integrations.</li>
-          <li>🚀 Passionate about cloud computing, scalable architecture, and user-centric design.</li>
-          <li>🎯 Dedicated to leveraging modern technologies to deliver impactful web solutions.</li>
+          <li>💻 <b>Full-Stack & SDLC:</b> Experienced in applying Software Development Life Cycle (SDLC) principles to build responsive, efficient, and maintainable applications.</li>
+          <li>🤖 <b>AI/ML & Agentic Systems:</b> Building production-grade Hybrid RAG pipelines, multi-agent LangGraph workflows, and computer vision models.</li>
+          <li>🚀 <b>Continuous Growth:</b> Committed to writing clean code, solving problems creatively, embracing new challenges, and collaborating to deliver high-quality digital experiences.</li>
+        </ul>
+      </details>
+      <details open>
+        <summary><b>💼 Experience (Click to collapse)</b></summary>
+        <ul>
+          <li><b>Software Engineering Intern</b><br><i>Medcube USA LLC (Present)</i></li>
         </ul>
       </details>
       <details open>
         <summary><b>🎓 Education (Click to collapse)</b></summary>
         <ul>
-          <li><b>BSc (Hons) in Software Engineering</b><br><i>Cardiff Metropolitan University, UK (2025 - Present)</i></li>
-          <li><b>Higher Diploma in Computing and Software Engineering</b><br><i>Cardiff Metropolitan University, UK (2024 - 2025)</i></li>
+          <li><b>BSc (Hons) in Software Engineering</b><br><i>Cardiff Metropolitan University, UK · ICBT Campus, Sri Lanka (2025 – 2026)</i></li>
+          <li><b>Higher Diploma in Computing & Software Engineering</b><br><i>Cardiff Metropolitan University, UK · ICBT Campus, Sri Lanka (2024 – 2025)</i></li>
+          <li><b>Secondary Education</b><br><i>Gurukula National College, Kelaniya, Sri Lanka (2014 – 2024)</i></li>
         </ul>
       </details>
       <details open>
-        <summary><b>📫 Contact & Socials (Click to collapse)</b></summary>
+        <summary><b>📜 Professional Certifications (Click to collapse)</b></summary>
         <br>
-        <a href="https://linkedin.com/in/chandika-wickramasena"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-        <a href="mailto:chandikawi20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+        <table>
+          <tr>
+            <th>Certification Title</th>
+            <th>Issuing Body</th>
+            <th>Verification</th>
+          </tr>
+          <tr>
+            <td><b>Diploma in Machine Learning with Python</b></td>
+            <td>Alison (2026)</td>
+            <td>Completed ✅</td>
+          </tr>
+          <tr>
+            <td><b>Diploma in Fundamentals of Artificial Intelligence</b></td>
+            <td>Alison (2026)</td>
+            <td>Completed ✅</td>
+          </tr>
+          <tr>
+            <td><b>Diploma in Information Technology Support</b></td>
+            <td>Alison (2026)</td>
+            <td><a href="https://alison.com/verify/16ae7f7374">Verify ↗</a></td>
+          </tr>
+          <tr>
+            <td><b>Diploma in Computer Networking</b></td>
+            <td>Alison (2025)</td>
+            <td><a href="https://alison.com/certification/check/627238f4ef">Verify ↗</a></td>
+          </tr>
+          <tr>
+            <td><b>Diploma in Project Management</b></td>
+            <td>Alison (2025)</td>
+            <td><a href="https://alison.com/certification/check/fff6ed409c">Verify ↗</a></td>
+          </tr>
+        </table>
+      </details>
+      <details open>
+        <summary><b>📫 Contact & Socials (Click to collapse)</b></summary>
+        <p><i>Always eager to connect, learn, collaborate, and explore opportunities in the evolving world of technology.</i></p>
+        <a href="https://chandikawickramasena.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+        <a href="https://linkedin.com/in/chandika-wickramasena-26152130a"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+        <a href="mailto:chandikawi20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+        <a href="https://wa.me/94774813055"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
       </details>
     </td>
   </tr>
@@ -51,92 +98,148 @@
 ## 💻 Technical Skills
 
 <details open>
-  <summary><b>Programming Languages</b></summary>
+  <summary><b>Languages & Frameworks (Click to collapse)</b></summary>
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,java,cpp,python,mysql" />
+    <img src="https://skillicons.dev/icons?i=python,js,ts,php,java,cpp,html,css" />
+  </p>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,bootstrap,nodejs,express,fastapi" />
   </p>
 </details>
 
 <details open>
-  <summary><b>Frameworks & Technologies</b></summary>
+  <summary><b>AI, Machine Learning & Agentic Systems (Click to collapse)</b></summary>
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,bootstrap,tailwind" />
+    <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+    <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+    <br>
+    <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black"/>
+    <img src="https://img.shields.io/badge/ChromaDB-FF4F00?style=for-the-badge&logo=database&logoColor=white"/>
+    <img src="https://img.shields.io/badge/XGBoost-1572B6?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Explainable_AI_(SHAP)-4B0082?style=for-the-badge&logo=python&logoColor=white"/>
   </p>
 </details>
 
 <details open>
-  <summary><b>Tools & Core Competencies</b></summary>
+  <summary><b>Databases, Cloud & DevOps (Click to collapse)</b></summary>
   <p align="center">
-    <img src="https://img.shields.io/badge/Full--Stack%20Development-000?style=for-the-badge&logo=Web&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-    <img src="https://img.shields.io/badge/RESTful%20APIs-005571?style=for-the-badge&logo=json&logoColor=white"/>
-    <br><br>
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,git,github,githubactions,vercel,netlify" />
   </p>
 </details>
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Featured Flagship Projects
 
 <table align="center" style="border: none;">
   <tr style="border: none;">
     <td width="50%" style="border: none; vertical-align: top;">
-      <h3>🏙️ LakEstates</h3>
-      <b>MERN Stack | Python | Machine Learning</b>
+      <h3>🤖 <a href="https://github.com/ChandikaWi/customer-support-triage-system">Customer Support Triage & HITL Co-Pilot</a></h3>
+      <b>Python | FastAPI | LangGraph | Hybrid RAG | Next.js 14 | pgvector</b>
       <ul>
-        <li>Web-Based Intelligent Real Estate Platform.</li>
-        <li>Built a predictive lifestyle-matching engine and price-prediction microservice using XGBoost.</li>
-        <li>Implemented Socket.io for low-latency communication and a deterministic NLP chatbot.</li>
+        <li>End-to-end AI/ML support operations platform with Temperature Scaling (ECE <b>11.86% → 1.49%</b>), Presidio PII anonymization, and OOD detection (<b>0.9055 AUROC</b>).</li>
+        <li>Hybrid RAG via PostgreSQL 16 + pgvector (HNSW) & BM25 achieving <b>91.67% Hit@1</b> and <b>100% Hit@5</b>.</li>
+        <li>6-node LangGraph HITL decision engine, ONNX Runtime (<b>3.42x</b> speedup), and <b>71/71</b> passing tests.</li>
       </ul>
     </td>
     <td width="50%" style="border: none; vertical-align: top;">
-      <h3>⚕️ Student Health Risk Predictor</h3>
-      <b>Python | Streamlit | Machine Learning</b>
+      <h3>⚡ <a href="https://github.com/ChandikaWi/agentic-api-engine">Agentic API Engine</a></h3>
+      <b>Python | Gemini API | LangGraph | FastAPI | React | ChromaDB</b>
       <ul>
-        <li>Clinical decision-support web application classifying health risk.</li>
-        <li>Engineered a heterogeneous gradient-boosted ensemble (LightGBM + CatBoost).</li>
-        <li>Integrated SHAP for explainable AI.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <td width="50%" style="border: none; vertical-align: top;">
-      <h3>⛽ FuelMaster</h3>
-      <b>MERN Stack | Tailwind CSS</b>
-      <ul>
-        <li>Enterprise-grade full-stack fuel management application.</li>
-        <li>Developed a POS module with shift management and automated cash variance reconciliation.</li>
-      </ul>
-    </td>
-    <td width="50%" style="border: none; vertical-align: top;">
-      <h3>🏨 Ocean View Resort</h3>
-      <b>Java EE | MySQL | RESTful APIs</b>
-      <ul>
-        <li>Distributed resort management system following MVC architecture.</li>
-        <li>Applied Test-Driven Development (TDD) with JUnit.</li>
+        <li>Autonomous multi-agent system turning API documentation into working integrations.</li>
+        <li>Self-healing 4-node pipeline: <i>Researcher</i> (ChromaDB), <i>Developer</i> (AST validation), <i>Executor</i> (sandbox), and <i>Critic</i>.</li>
+        <li>Glassmorphic React dashboard streaming real-time agent states via WebSockets.</li>
       </ul>
     </td>
   </tr>
   <tr style="border: none;">
     <td width="50%" style="border: none; vertical-align: top;">
-      <h3>💊 MediLink</h3>
-      <b>HTML5/CSS3 | Bootstrap | PHP | MySQL | OCR</b>
+      <h3>🦷 <a href="https://github.com/ChandikaWi/SmileCare-AI">SmileCare AI</a></h3>
+      <b>Next.js | FastAPI | PyTorch | YOLOv8 | PostgreSQL | Tailwind CSS</b>
       <ul>
-        <li>Medicine Expiry & Availability Tracker.</li>
-        <li>Integrated Tesseract OCR to let patients search for medicines by uploading photos.</li>
+        <li>Clinical dental triage & panoramic OPG X-Ray diagnostics platform.</li>
+        <li>Custom-trained <b>YOLOv8</b> model detecting caries, root fractures, impacted teeth, and periapical lesions.</li>
+        <li>Role-based clinical workflow, automated PDF diagnostic reports, and SMTP/SMS alerts.</li>
       </ul>
     </td>
     <td width="50%" style="border: none; vertical-align: top;">
-      <h3>💪 FitZone Fitness Center</h3>
-      <b>HTML5/CSS3 | JavaScript | PHP</b>
+      <h3>🏙️ <a href="https://github.com/ChandikaWi/real-estate-platform">LakEstates</a></h3>
+      <b>MERN Stack | Python | XGBoost | Socket.io</b>
       <ul>
-        <li>Responsive gym management web application.</li>
-        <li>Implemented dynamic class timetables, BMI calculator, and secure user authentication.</li>
+        <li>Intelligent PropTech real estate platform with an XGBoost ML price-valuation microservice.</li>
+        <li>Single-document atomic transactions via MongoDB WiredTiger MVCC to prevent double-booking.</li>
+        <li>Content-based lifestyle-matching recommendation engine and real-time messaging.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td width="50%" style="border: none; vertical-align: top;">
+      <h3>⛽ <a href="https://github.com/ChandikaWi/fuel-management-system">FuelMaster</a></h3>
+      <b>React (Vite) | Node.js | Express | MongoDB Atlas | Recharts</b>
+      <ul>
+        <li>Enterprise-grade fuel station management & Point-of-Sale (POS) system.</li>
+        <li>Role-based auditing (Admin/Cashier), shift open/close routines, and automated variance reconciliation.</li>
+        <li>Real-time tank capacity analytics, <code>jsPDF</code> invoicing, and CSV accounting exports.</li>
+      </ul>
+    </td>
+    <td width="50%" style="border: none; vertical-align: top;">
+      <h3>⚕️ <a href="https://github.com/ChandikaWi/Health-Risk-App">Student Health Risk Predictor</a></h3>
+      <b>Python | Streamlit | LightGBM | CatBoost | SHAP</b>
+      <ul>
+        <li>Clinical decision-support ensemble for categorical health risk classification.</li>
+        <li>Heterogeneous gradient-boosted ensemble (LightGBM + CatBoost) achieving <b>0.902 Balanced Accuracy</b>.</li>
+        <li>Integrated <b>SHAP</b> values for transparent, explainable AI (XAI) feature attribution.</li>
       </ul>
     </td>
   </tr>
 </table>
+
+<details open>
+  <summary><b>📂 More Engineering Projects (Click to collapse)</b></summary>
+  <br>
+  <table>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Core Stack</th>
+      <th>Repo</th>
+    </tr>
+    <tr>
+      <td><b>Ocean View Resort</b></td>
+      <td>Distributed room reservation system with REST APIs, JavaMail alerts, and JUnit TDD coverage.</td>
+      <td><code>Java EE</code>, <code>MySQL</code>, <code>Servlets/JSP</code>, <code>JUnit</code></td>
+      <td><a href="https://github.com/ChandikaWi/OceanViewResort">Code ↗</a></td>
+    </tr>
+    <tr>
+      <td><b>MediLink</b></td>
+      <td>Medicine availability & expiry tracker with Tesseract OCR packaging search and pharmacy locator.</td>
+      <td><code>PHP</code>, <code>MySQL</code>, <code>Bootstrap</code>, <code>Tesseract OCR</code></td>
+      <td><a href="https://github.com/ChandikaWi/MediLink">Code ↗</a></td>
+    </tr>
+    <tr>
+      <td><b>FitZone Fitness</b></td>
+      <td>Gym membership platform with interactive BMI calculator, dynamic timetables, and bcrypt auth.</td>
+      <td><code>PHP</code>, <code>MySQL</code>, <code>JavaScript</code>, <code>CSS3</code></td>
+      <td><a href="https://github.com/ChandikaWi/fitzone-fitness-center">Code ↗</a></td>
+    </tr>
+    <tr>
+      <td><b>FundGuardian</b></td>
+      <td>Personal finance dashboard with real-time budget forecasting and Chart.js visualizations.</td>
+      <td><code>PHP</code>, <code>MySQL</code>, <code>JavaScript</code>, <code>Chart.js</code></td>
+      <td><a href="https://github.com/ChandikaWi/FundGuardian-Dashboard">Code ↗</a></td>
+    </tr>
+    <tr>
+      <td><b>The Paws Shop</b></td>
+      <td>Desktop pet supply inventory management app with role-based workflows and transaction logging.</td>
+      <td><code>Java</code>, <code>Swing</code>, <code>JDBC</code>, <code>MySQL</code></td>
+      <td><a href="https://github.com/ChandikaWi/PawsShop">Code ↗</a></td>
+    </tr>
+  </table>
+</details>
 
 ---
 
@@ -152,26 +255,27 @@
 
 ---
 
-## 💡 Professional Work Style & Philosophy
+## 💡 Engineering Principles & Philosophy
 
-<details>
-  <summary><b>🛠️ How do you approach complex software problems? (Click to expand)</b></summary>
+<details open>
+  <summary><b>🛠️ How do you approach complex software problems? (Click to collapse)</b></summary>
   <blockquote>
-    I believe in breaking down monolithic problems into manageable, independent microservices or modules. I prioritize clear architectural diagrams before writing a single line of code, ensuring that the system is scalable and maintainable from day one.
+    <i>"Simplicity is prerequisite for reliability." — Edsger W. Dijkstra</i><br><br>
+    I favor decoupled services, predictable error handling, defensive input validation, and readable, self-documenting code. Applying disciplined SDLC principles ensures applications are both user-centric and maintainable from day one.
   </blockquote>
 </details>
 
-<details>
-  <summary><b>🤝 What is your ideal team environment? (Click to expand)</b></summary>
+<details open>
+  <summary><b>🤝 What is your ideal team environment? (Click to collapse)</b></summary>
   <blockquote>
-    I thrive in collaborative, Agile environments where code reviews are rigorous but empathetic. I value teams that prioritize CI/CD automation, comprehensive testing (TDD), and continuous learning.
+    I thrive in collaborative, Agile environments where code reviews are rigorous yet empathetic. I value teams that prioritize automated testing, CI/CD pipelines, and continuous knowledge sharing.
   </blockquote>
 </details>
 
-<details>
-  <summary><b>🚀 What are you currently focused on learning? (Click to expand)</b></summary>
+<details open>
+  <summary><b>🚀 What are you currently focused on learning? (Click to collapse)</b></summary>
   <blockquote>
-    Currently, I'm deep diving into <b>Advanced Cloud Architectures</b> (AWS/GCP), mastering container orchestration with <b>Kubernetes</b>, and exploring the integration of Large Language Models into traditional SaaS products.
+    Currently, I'm deepening my expertise in <b>Multi-Agent AI Ecosystems</b> (LangGraph & Hybrid RAG), <b>Cloud Computing Architectures</b>, and scaling production ML inference pipelines.
   </blockquote>
 </details>
 
